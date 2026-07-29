@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "pageCount": 310,
+    "genre": "Fantasy",
+    "releaseDate": "1937-09-21"
+  },
+  {
+    "id": 2,
+    "name": "1984",
+    "author": "George Orwell",
+    "pageCount": 328,
+    "genre": "Dystopian",
+    "releaseDate": "1949-06-08"
+  },
+  {
+    "id": 3,
+    "name": "Clean Code",
+    "author": "Robert C. Martin",
+    "pageCount": 464,
+    "genre": "Programming",
+    "releaseDate": "2008-08-01"
+  },
+  {
+    "id": 4,
+    "name": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "pageCount": 352,
+    "genre": "Programming",
+    "releaseDate": "1999-10-30"
+  },
+  {
+    "id": 5,
+    "name": "Dune",
+    "author": "Frank Herbert",
+    "pageCount": 412,
+    "genre": "Science Fiction",
+    "releaseDate": "1965-08-01"
+  },
+  {
+    "id": 6,
+    "name": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "pageCount": 223,
+    "genre": "Fantasy",
+    "releaseDate": "1997-06-26"
+  },
+  {
+    "id": 7,
+    "name": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "pageCount": 1178,
+    "genre": "Fantasy",
+    "releaseDate": "1954-07-29"
+  },
+  {
+    "id": 8,
+    "name": "Atomic Habits",
+    "author": "James Clear",
+    "pageCount": 320,
+    "genre": "Self-help",
+    "releaseDate": "2018-10-16"
+  }
+]
